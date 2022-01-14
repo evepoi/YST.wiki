@@ -9,3 +9,4 @@ Welcome to the YST.grf wiki!
 * 그날트리
 * 킹거
 * Dat Tree
+* Gamunbi
