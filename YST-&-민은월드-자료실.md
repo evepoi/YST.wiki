@@ -1,4 +1,6 @@
-Welcome to the YST.grf wiki!
+안녕하세요. YST & 민은월드 자료실입니다.<br>
+특히 이곳은 YST에서 누가 제작한 곳인지를 기록하고 있으며, 그외 민은월드 세이브 자료에 대해서 순차적으로 정리하고 있습니다.<br>
+
 # Contributors
 ## Coder
 * ME Making - coder
